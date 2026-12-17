@@ -1,0 +1,51 @@
+plugins {
+    id "com.android.application"
+    id "com.chaquo.python"
+}
+
+def generatedPythonDir = file("$buildDir/generated/python")
+
+tasks.register("syncNightskyPython", Copy) {
+    from(new File(rootProject.projectDir.parentFile, "nightsky_tool")) {
+        exclude "**/__pycache__/**"
+        exclude "**/*.pyc"
+        exclude "data/sources/**"
+    }
+    into(new File(generatedPythonDir, "nightsky_tool"))
+}
+
+android {
+    namespace "com.example.nightskyplanner"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.example.nightskyplanner"
+        minSdk 24
+        targetSdk 35
+        versionCode 4
+        versionName "0.3.0"
+
+        ndk {
+            abiFilters "arm64-v8a", "x86_64"
+        }
+    }
+}
+
+chaquopy {
+    defaultConfig {
+        version = "3.13"
+        extractPackages("nightsky_tool")
+    }
+
+    sourceSets {
+        main {
+            srcDirs = ["src/main/python", generatedPythonDir]
+        }
+    }
+}
+
+tasks.matching { task ->
+    task.name == "mergeDebugPythonSources" || task.name == "mergeReleasePythonSources"
+}.configureEach {
+    dependsOn(tasks.named("syncNightskyPython"))
+}

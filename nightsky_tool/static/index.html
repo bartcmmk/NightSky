@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nightsky Camera Planner</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="control-panel">
+        <div class="brand">
+          <div>
+            <h1>Nightsky Camera Planner</h1>
+            <p id="statusText">Loading sky model</p>
+          </div>
+          <button class="icon-button" id="refreshButton" title="Refresh sky" aria-label="Refresh sky">R</button>
+        </div>
+
+        <section class="panel-section">
+          <h2>Observer</h2>
+          <button class="text-button" id="gpsButton" type="button">Use my location (GPS)</button>
+          <form id="locationForm" class="location-form">
+            <label>
+              Location
+              <input
+                id="locationInput"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="51.86696, 5.84421 or Nijmegen or an address"
+              >
+            </label>
+            <button class="text-button" id="locationSetButton" type="submit">Set</button>
+          </form>
+          <div id="locationStatus" class="location-status muted" aria-live="polite">Locating...</div>
+          <input id="latInput" type="hidden" value="52.3676">
+          <input id="lonInput" type="hidden" value="4.9041">
+          <label>
+            Local time
+            <input id="timeInput" type="datetime-local">
+          </label>
+          <div id="timezoneText" class="muted">Browser timezone</div>
+          <button class="text-button" id="nowButton">Use current local time</button>
+        </section>
+
+        <section class="panel-section">
+          <h2>Platform Offsets</h2>
+          <div class="field-grid three">
+            <label>
+              Yaw
+              <input id="yawInput" type="number" step="0.1" value="0">
+            </label>
+            <label>
+              Pitch
+              <input id="pitchInput" type="number" step="0.1" value="0">
+            </label>
+            <label>
+              Roll
+              <input id="rollInput" type="number" step="0.1" value="0">
+            </label>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2>Camera View</h2>
+          <label class="range-label">
+            <span>Heading <output id="cameraAzValue">0 deg</output></span>
+            <input id="cameraAzInput" type="range" min="0" max="360" step="1" value="0">
+          </label>
+          <div class="field-grid two">
+            <label>
+              Altitude
+              <input id="cameraAltInput" type="number" min="0" max="90" step="1" value="45">
+            </label>
+            <label>
+              FOV
+              <input id="fovInput" type="number" min="2" max="90" step="1" value="18">
+            </label>
+          </div>
+          <button class="text-button" id="reverseButton">Reverse search view</button>
+          <div id="reverseResults" class="compact-results" aria-live="polite"></div>
+        </section>
+
+        <section class="panel-section">
+          <h2>Visibility</h2>
+          <label class="range-label">
+            <span>Score <output id="visibilityValue">8.0 / 10</output></span>
+            <input id="visibilityInput" type="range" min="1" max="10" value="8" step="0.1">
+          </label>
+          <div id="limitingMagnitudeText" class="muted">Limiting magnitude: 5.5</div>
+          <div id="skyStateText" class="muted">Sky: computing</div>
+        </section>
+
+        <section class="panel-section">
+          <h2>Calibration</h2>
+          <div id="calibrationStatus" class="muted">Use reference targets to estimate the visibility score.</div>
+          <div id="calibrationList" class="calibration-list"></div>
+          <button class="text-button" id="resetCalibrationButton">Reset calibration</button>
+        </section>
+
+        <section class="panel-section">
+          <h2>Target</h2>
+          <label>
+            Search
+            <input id="searchInput" type="search" placeholder="Sirius, M31, Moon, Jupiter">
+          </label>
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </section>
+
+        <section class="panel-section target-panel" id="targetPanel">
+          <h2>Selection</h2>
+          <div id="selectionEmpty" class="muted">No target selected.</div>
+          <div id="selectionDetails" class="selection-details hidden"></div>
+          <button class="primary-button" id="slewButton" disabled>Slew simulated mount</button>
+        </section>
+      </aside>
+
+      <section class="sky-stage">
+        <div class="top-bar">
+          <div class="map-title">
+            <span id="visibleCount">0 visible</span>
+            <span id="hoverText">Zenith centered projection</span>
+            <span id="cameraText">Camera 0 deg az, 45 deg alt</span>
+          </div>
+          <div class="map-tools">
+            <label class="inline-toggle">
+              <input id="visibleOnlyInput" type="checkbox" checked>
+              Detectable only
+            </label>
+            <label class="zoom-control">
+              Zoom
+              <input id="zoomInput" type="range" min="0.75" max="1.8" value="1" step="0.05">
+            </label>
+          </div>
+        </div>
+        <canvas id="skyCanvas"></canvas>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

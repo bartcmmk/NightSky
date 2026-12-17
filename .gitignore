@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs from running the server
+*.log
+
+# Android Studio / Gradle build output
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/local.properties
+*.apk
+*.aab
+
+# Signing keys, if you ever make a release build (never commit these)
+*.jks
+*.keystore
+
+# Editor / OS clutter
+.vscode/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store

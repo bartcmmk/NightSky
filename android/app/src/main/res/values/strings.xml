@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nightsky Planner</string>
+    <string name="loading_text">Starting Nightsky Planner...</string>
+    <string name="starting_text">Starting Nightsky Planner... attempt %1$d</string>
+    <string name="retrying_text">The sky server is still starting. Retrying...</string>
+    <string name="server_timeout_text">The local sky server did not start. Close and reopen the app. If this keeps happening, rebuild the APK and check Android Studio Logcat.</string>
+    <string name="server_failed_text">The local sky server failed to start: %1$s</string>
+</resources>

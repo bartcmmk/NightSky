@@ -1,0 +1,2958 @@
+{
+ "metadata": {
+  "generated_by": "tools/build_real_catalog.py",
+  "source": "Stellarium 'modern' sky culture (IAU constellations)",
+  "url": "https://github.com/Stellarium/stellarium/tree/master/skycultures/modern",
+  "license": "CC BY-SA 4.0"
+ },
+ "constellations": [
+  {
+   "id": "constellation-and",
+   "abbreviation": "And",
+   "name": "Andromeda",
+   "english": "Andromeda",
+   "lines": [
+    [
+     "hyg-676",
+     "hyg-3086",
+     "hyg-5436"
+    ],
+    [
+     "hyg-9618",
+     "hyg-5436",
+     "hyg-4426",
+     "hyg-3871"
+    ]
+   ],
+   "stars": [
+    "hyg-3086",
+    "hyg-3871",
+    "hyg-4426",
+    "hyg-5436",
+    "hyg-676",
+    "hyg-9618"
+   ]
+  },
+  {
+   "id": "constellation-ant",
+   "abbreviation": "Ant",
+   "name": "Antlia",
+   "english": "Air Pump",
+   "lines": [
+    [
+     "hyg-51027",
+     "hyg-48786"
+    ]
+   ],
+   "stars": [
+    "hyg-48786",
+    "hyg-51027"
+   ]
+  },
+  {
+   "id": "constellation-aps",
+   "abbreviation": "Aps",
+   "name": "Apus",
+   "english": "Bird of Paradise",
+   "lines": [
+    [
+     "hyg-72144",
+     "hyg-80819",
+     "hyg-81602"
+    ]
+   ],
+   "stars": [
+    "hyg-72144",
+    "hyg-80819",
+    "hyg-81602"
+   ]
+  },
+  {
+   "id": "constellation-aqr",
+   "abbreviation": "Aqr",
+   "name": "Aquarius",
+   "english": "Water Bearer",
+   "lines": [
+    [
+     "hyg-105936",
+     "hyg-108728",
+     "hyg-110049",
+     "hyg-110614",
+     "hyg-111147",
+     "hyg-112601",
+     "hyg-114493",
+     "hyg-115073"
+    ],
+    [
+     "hyg-108728",
+     "hyg-109657",
+     "hyg-108793"
+    ],
+    [
+     "hyg-109657",
+     "hyg-110776",
+     "hyg-112357",
+     "hyg-112776",
+     "hyg-113980"
+    ],
+    [
+     "hyg-102287",
+     "hyg-105936"
+    ]
+   ],
+   "stars": [
+    "hyg-102287",
+    "hyg-105936",
+    "hyg-108728",
+    "hyg-108793",
+    "hyg-109657",
+    "hyg-110049",
+    "hyg-110614",
+    "hyg-110776",
+    "hyg-111147",
+    "hyg-112357",
+    "hyg-112601",
+    "hyg-112776",
+    "hyg-113980",
+    "hyg-114493",
+    "hyg-115073"
+   ]
+  },
+  {
+   "id": "constellation-aql",
+   "abbreviation": "Aql",
+   "name": "Aquila",
+   "english": "Eagle",
+   "lines": [
+    [
+     "hyg-97725",
+     "hyg-97338",
+     "hyg-96970"
+    ],
+    [
+     "hyg-97338",
+     "hyg-95207",
+     "hyg-97493"
+    ],
+    [
+     "hyg-99156",
+     "hyg-97493"
+    ],
+    [
+     "hyg-95207",
+     "hyg-93452",
+     "hyg-92951"
+    ],
+    [
+     "hyg-95207",
+     "hyg-93510"
+    ]
+   ],
+   "stars": [
+    "hyg-92951",
+    "hyg-93452",
+    "hyg-93510",
+    "hyg-95207",
+    "hyg-96970",
+    "hyg-97338",
+    "hyg-97493",
+    "hyg-97725",
+    "hyg-99156"
+   ]
+  },
+  {
+   "id": "constellation-ara",
+   "abbreviation": "Ara",
+   "name": "Ara",
+   "english": "Altar",
+   "lines": [
+    [
+     "hyg-88439",
+     "hyg-85530",
+     "hyg-82826",
+     "hyg-82112",
+     "hyg-85467",
+     "hyg-85008",
+     "hyg-84999",
+     "hyg-88439"
+    ]
+   ],
+   "stars": [
+    "hyg-82112",
+    "hyg-82826",
+    "hyg-84999",
+    "hyg-85008",
+    "hyg-85467",
+    "hyg-85530",
+    "hyg-88439"
+   ]
+  },
+  {
+   "id": "constellation-ari",
+   "abbreviation": "Ari",
+   "name": "Aries",
+   "english": "Ram",
+   "lines": [
+    [
+     "hyg-13176",
+     "hyg-9861",
+     "hyg-8884",
+     "hyg-8813"
+    ]
+   ],
+   "stars": [
+    "hyg-13176",
+    "hyg-8813",
+    "hyg-8884",
+    "hyg-9861"
+   ]
+  },
+  {
+   "id": "constellation-aur",
+   "abbreviation": "Aur",
+   "name": "Auriga",
+   "english": "Charioteer",
+   "lines": [
+    [
+     "hyg-28309",
+     "hyg-28288",
+     "hyg-24549",
+     "hyg-23398",
+     "hyg-22961"
+    ],
+    [
+     "hyg-25364",
+     "hyg-22961"
+    ],
+    [
+     "hyg-25364",
+     "hyg-28309"
+    ]
+   ],
+   "stars": [
+    "hyg-22961",
+    "hyg-23398",
+    "hyg-24549",
+    "hyg-25364",
+    "hyg-28288",
+    "hyg-28309"
+   ]
+  },
+  {
+   "id": "constellation-boo",
+   "abbreviation": "Boo",
+   "name": "Bo\u00f6tes",
+   "english": "Bo\u00f6tes",
+   "lines": [
+    [
+     "hyg-71569",
+     "hyg-69451",
+     "hyg-71879",
+     "hyg-74438",
+     "hyg-73327",
+     "hyg-70851",
+     "hyg-70828",
+     "hyg-69451",
+     "hyg-67711",
+     "hyg-67246"
+    ]
+   ],
+   "stars": [
+    "hyg-67246",
+    "hyg-67711",
+    "hyg-69451",
+    "hyg-70828",
+    "hyg-70851",
+    "hyg-71569",
+    "hyg-71879",
+    "hyg-73327",
+    "hyg-74438"
+   ]
+  },
+  {
+   "id": "constellation-cae",
+   "abbreviation": "Cae",
+   "name": "Caelum",
+   "english": "Engraving Tool",
+   "lines": [
+    [
+     "hyg-21008",
+     "hyg-21717",
+     "hyg-21808"
+    ]
+   ],
+   "stars": [
+    "hyg-21008",
+    "hyg-21717",
+    "hyg-21808"
+   ]
+  },
+  {
+   "id": "constellation-cam",
+   "abbreviation": "Cam",
+   "name": "Camelopardalis",
+   "english": "Giraffe",
+   "lines": [
+    [
+     "hyg-16187",
+     "hyg-18458",
+     "hyg-22730"
+    ],
+    [
+     "hyg-16187",
+     "hyg-17917",
+     "hyg-22730"
+    ],
+    [
+     "hyg-17917",
+     "hyg-25047"
+    ]
+   ],
+   "stars": [
+    "hyg-16187",
+    "hyg-17917",
+    "hyg-18458",
+    "hyg-22730",
+    "hyg-25047"
+   ]
+  },
+  {
+   "id": "constellation-cnc",
+   "abbreviation": "Cnc",
+   "name": "Cancer",
+   "english": "Crab",
+   "lines": [
+    [
+     "hyg-42984",
+     "hyg-42687",
+     "hyg-40728"
+    ],
+    [
+     "hyg-42687",
+     "hyg-42792",
+     "hyg-40411"
+    ],
+    [
+     "hyg-42792",
+     "hyg-43939"
+    ]
+   ],
+   "stars": [
+    "hyg-40411",
+    "hyg-40728",
+    "hyg-42687",
+    "hyg-42792",
+    "hyg-42984",
+    "hyg-43939"
+   ]
+  },
+  {
+   "id": "constellation-cvn",
+   "abbreviation": "CVn",
+   "name": "Canes Venatici",
+   "english": "Hunting Dogs",
+   "lines": [
+    [
+     "hyg-61124",
+     "hyg-62925"
+    ]
+   ],
+   "stars": [
+    "hyg-61124",
+    "hyg-62925"
+   ]
+  },
+  {
+   "id": "constellation-cma",
+   "abbreviation": "CMa",
+   "name": "Canis Major",
+   "english": "Greater Dog",
+   "lines": [
+    [
+     "hyg-33073",
+     "hyg-33956",
+     "hyg-33260",
+     "hyg-32263",
+     "hyg-33888",
+     "hyg-34354",
+     "hyg-34943",
+     "hyg-35806"
+    ],
+    [
+     "hyg-33492",
+     "hyg-33769",
+     "hyg-34354"
+    ],
+    [
+     "hyg-33769",
+     "hyg-33078",
+     "hyg-31512",
+     "hyg-31339"
+    ],
+    [
+     "hyg-31512",
+     "hyg-30251"
+    ],
+    [
+     "hyg-31512",
+     "hyg-32263"
+    ],
+    [
+     "hyg-33492",
+     "hyg-32672"
+    ],
+    [
+     "hyg-30049",
+     "hyg-33492"
+    ],
+    [
+     "hyg-33260",
+     "hyg-33073"
+    ]
+   ],
+   "stars": [
+    "hyg-30049",
+    "hyg-30251",
+    "hyg-31339",
+    "hyg-31512",
+    "hyg-32263",
+    "hyg-32672",
+    "hyg-33073",
+    "hyg-33078",
+    "hyg-33260",
+    "hyg-33492",
+    "hyg-33769",
+    "hyg-33888",
+    "hyg-33956",
+    "hyg-34354",
+    "hyg-34943",
+    "hyg-35806"
+   ]
+  },
+  {
+   "id": "constellation-cmi",
+   "abbreviation": "CMi",
+   "name": "Canis Minor",
+   "english": "Lesser Dog",
+   "lines": [
+    [
+     "hyg-37173",
+     "hyg-36087"
+    ]
+   ],
+   "stars": [
+    "hyg-36087",
+    "hyg-37173"
+   ]
+  },
+  {
+   "id": "constellation-cap",
+   "abbreviation": "Cap",
+   "name": "Capricornus",
+   "english": "Capricornus",
+   "lines": [
+    [
+     "hyg-99743",
+     "hyg-100020",
+     "hyg-103804",
+     "hyg-105175",
+     "hyg-106642",
+     "hyg-107213"
+    ],
+    [
+     "hyg-105175",
+     "hyg-105540",
+     "hyg-103804"
+    ],
+    [
+     "hyg-100020",
+     "hyg-102154"
+    ],
+    [
+     "hyg-103804",
+     "hyg-102647"
+    ]
+   ],
+   "stars": [
+    "hyg-100020",
+    "hyg-102154",
+    "hyg-102647",
+    "hyg-103804",
+    "hyg-105175",
+    "hyg-105540",
+    "hyg-106642",
+    "hyg-107213",
+    "hyg-99743"
+   ]
+  },
+  {
+   "id": "constellation-car",
+   "abbreviation": "Car",
+   "name": "Carina",
+   "english": "Keel",
+   "lines": [
+    [
+     "hyg-45106",
+     "hyg-49958",
+     "hyg-52268",
+     "hyg-52317",
+     "hyg-54304",
+     "hyg-53099",
+     "hyg-51087",
+     "hyg-50229",
+     "hyg-45425"
+    ],
+    [
+     "hyg-42449",
+     "hyg-40921",
+     "hyg-30365"
+    ],
+    [
+     "hyg-44952",
+     "hyg-45425"
+    ],
+    [
+     "hyg-44952",
+     "hyg-42449"
+    ],
+    [
+     "hyg-30365",
+     "hyg-31605"
+    ],
+    [
+     "hyg-40921",
+     "hyg-39318"
+    ]
+   ],
+   "stars": [
+    "hyg-30365",
+    "hyg-31605",
+    "hyg-39318",
+    "hyg-40921",
+    "hyg-42449",
+    "hyg-44952",
+    "hyg-45106",
+    "hyg-45425",
+    "hyg-49958",
+    "hyg-50229",
+    "hyg-51087",
+    "hyg-52268",
+    "hyg-52317",
+    "hyg-53099",
+    "hyg-54304"
+   ]
+  },
+  {
+   "id": "constellation-cas",
+   "abbreviation": "Cas",
+   "name": "Cassiopeia",
+   "english": "Cassiopeia",
+   "lines": [
+    [
+     "hyg-8867",
+     "hyg-6672",
+     "hyg-4417",
+     "hyg-3172",
+     "hyg-744"
+    ]
+   ],
+   "stars": [
+    "hyg-3172",
+    "hyg-4417",
+    "hyg-6672",
+    "hyg-744",
+    "hyg-8867"
+   ]
+  },
+  {
+   "id": "constellation-cen",
+   "abbreviation": "Cen",
+   "name": "Centaurus",
+   "english": "Centaur",
+   "lines": [
+    [
+     "hyg-71456",
+     "hyg-68483",
+     "hyg-66447",
+     "hyg-67786",
+     "hyg-68064",
+     "hyg-67259",
+     "hyg-67251",
+     "hyg-65729",
+     "hyg-64904"
+    ],
+    [
+     "hyg-67251",
+     "hyg-68714"
+    ],
+    [
+     "hyg-67259",
+     "hyg-71125",
+     "hyg-73107"
+    ],
+    [
+     "hyg-67786",
+     "hyg-61739",
+     "hyg-60635",
+     "hyg-59016",
+     "hyg-56311",
+     "hyg-56392"
+    ]
+   ],
+   "stars": [
+    "hyg-56311",
+    "hyg-56392",
+    "hyg-59016",
+    "hyg-60635",
+    "hyg-61739",
+    "hyg-64904",
+    "hyg-65729",
+    "hyg-66447",
+    "hyg-67251",
+    "hyg-67259",
+    "hyg-67786",
+    "hyg-68064",
+    "hyg-68483",
+    "hyg-68714",
+    "hyg-71125",
+    "hyg-71456",
+    "hyg-73107"
+   ]
+  },
+  {
+   "id": "constellation-cep",
+   "abbreviation": "Cep",
+   "name": "Cepheus",
+   "english": "Cepheus",
+   "lines": [
+    [
+     "hyg-109146",
+     "hyg-112364",
+     "hyg-105691",
+     "hyg-104861",
+     "hyg-109146"
+    ],
+    [
+     "hyg-112364",
+     "hyg-116361",
+     "hyg-105691"
+    ]
+   ],
+   "stars": [
+    "hyg-104861",
+    "hyg-105691",
+    "hyg-109146",
+    "hyg-112364",
+    "hyg-116361"
+   ]
+  },
+  {
+   "id": "constellation-cet",
+   "abbreviation": "Cet",
+   "name": "Cetus",
+   "english": "Whale",
+   "lines": [
+    [
+     "hyg-10300",
+     "hyg-11457"
+    ],
+    [
+     "hyg-8087",
+     "hyg-3413",
+     "hyg-1559"
+    ],
+    [
+     "hyg-3413",
+     "hyg-5353",
+     "hyg-6523",
+     "hyg-8628",
+     "hyg-11318",
+     "hyg-12357",
+     "hyg-12737",
+     "hyg-11755",
+     "hyg-8087"
+    ],
+    [
+     "hyg-10800",
+     "hyg-12357"
+    ],
+    [
+     "hyg-10800",
+     "hyg-12355",
+     "hyg-12673",
+     "hyg-14100",
+     "hyg-13920",
+     "hyg-12795",
+     "hyg-11457",
+     "hyg-12062",
+     "hyg-12673"
+    ]
+   ],
+   "stars": [
+    "hyg-10300",
+    "hyg-10800",
+    "hyg-11318",
+    "hyg-11457",
+    "hyg-11755",
+    "hyg-12062",
+    "hyg-12355",
+    "hyg-12357",
+    "hyg-12673",
+    "hyg-12737",
+    "hyg-12795",
+    "hyg-13920",
+    "hyg-14100",
+    "hyg-1559",
+    "hyg-3413",
+    "hyg-5353",
+    "hyg-6523",
+    "hyg-8087",
+    "hyg-8628"
+   ]
+  },
+  {
+   "id": "constellation-cha",
+   "abbreviation": "Cha",
+   "name": "Chamaeleon",
+   "english": "Chameleon",
+   "lines": [
+    [
+     "hyg-40587",
+     "hyg-51690",
+     "hyg-59816"
+    ]
+   ],
+   "stars": [
+    "hyg-40587",
+    "hyg-51690",
+    "hyg-59816"
+   ]
+  },
+  {
+   "id": "constellation-cir",
+   "abbreviation": "Cir",
+   "name": "Circinus",
+   "english": "Drawing Compass",
+   "lines": [
+    [
+     "hyg-71682",
+     "hyg-75094"
+    ],
+    [
+     "hyg-71682",
+     "hyg-74595"
+    ]
+   ],
+   "stars": [
+    "hyg-71682",
+    "hyg-74595",
+    "hyg-75094"
+   ]
+  },
+  {
+   "id": "constellation-col",
+   "abbreviation": "Col",
+   "name": "Columba",
+   "english": "Dove",
+   "lines": [
+    [
+     "hyg-30204",
+     "hyg-29734",
+     "hyg-28127",
+     "hyg-27559",
+     "hyg-28256"
+    ],
+    [
+     "hyg-27559",
+     "hyg-26569",
+     "hyg-25794"
+    ]
+   ],
+   "stars": [
+    "hyg-25794",
+    "hyg-26569",
+    "hyg-27559",
+    "hyg-28127",
+    "hyg-28256",
+    "hyg-29734",
+    "hyg-30204"
+   ]
+  },
+  {
+   "id": "constellation-com",
+   "abbreviation": "Com",
+   "name": "Coma Berenices",
+   "english": "Bernice's Hair",
+   "lines": [
+    [
+     "hyg-64037",
+     "hyg-64189",
+     "hyg-60554"
+    ]
+   ],
+   "stars": [
+    "hyg-60554",
+    "hyg-64037",
+    "hyg-64189"
+   ]
+  },
+  {
+   "id": "constellation-cra",
+   "abbreviation": "CrA",
+   "name": "Corona Australis",
+   "english": "Southern Crown",
+   "lines": [
+    [
+     "hyg-91589",
+     "hyg-92697",
+     "hyg-92881",
+     "hyg-93530",
+     "hyg-93819",
+     "hyg-93865",
+     "hyg-93710",
+     "hyg-93248",
+     "hyg-92661"
+    ],
+    [
+     "hyg-91589",
+     "hyg-90605"
+    ]
+   ],
+   "stars": [
+    "hyg-90605",
+    "hyg-91589",
+    "hyg-92661",
+    "hyg-92697",
+    "hyg-92881",
+    "hyg-93248",
+    "hyg-93530",
+    "hyg-93710",
+    "hyg-93819",
+    "hyg-93865"
+   ]
+  },
+  {
+   "id": "constellation-crb",
+   "abbreviation": "CrB",
+   "name": "Corona Borealis",
+   "english": "Northern Crown",
+   "lines": [
+    [
+     "hyg-75895",
+     "hyg-75466",
+     "hyg-76035",
+     "hyg-76716",
+     "hyg-77276",
+     "hyg-77923",
+     "hyg-78256"
+    ]
+   ],
+   "stars": [
+    "hyg-75466",
+    "hyg-75895",
+    "hyg-76035",
+    "hyg-76716",
+    "hyg-77276",
+    "hyg-77923",
+    "hyg-78256"
+   ]
+  },
+  {
+   "id": "constellation-crv",
+   "abbreviation": "Crv",
+   "name": "Corvus",
+   "english": "Crow",
+   "lines": [
+    [
+     "hyg-60983",
+     "hyg-60776",
+     "hyg-59621",
+     "hyg-59134",
+     "hyg-59020"
+    ],
+    [
+     "hyg-59134",
+     "hyg-61166",
+     "hyg-60776"
+    ]
+   ],
+   "stars": [
+    "hyg-59020",
+    "hyg-59134",
+    "hyg-59621",
+    "hyg-60776",
+    "hyg-60983",
+    "hyg-61166"
+   ]
+  },
+  {
+   "id": "constellation-crt",
+   "abbreviation": "Crt",
+   "name": "Crater",
+   "english": "Cup",
+   "lines": [
+    [
+     "hyg-53584",
+     "hyg-54522",
+     "hyg-55539",
+     "hyg-55118",
+     "hyg-53584"
+    ],
+    [
+     "hyg-55118",
+     "hyg-55521",
+     "hyg-56464",
+     "hyg-58014",
+     "hyg-57111",
+     "hyg-55539"
+    ]
+   ],
+   "stars": [
+    "hyg-53584",
+    "hyg-54522",
+    "hyg-55118",
+    "hyg-55521",
+    "hyg-55539",
+    "hyg-56464",
+    "hyg-57111",
+    "hyg-58014"
+   ]
+  },
+  {
+   "id": "constellation-cru",
+   "abbreviation": "Cru",
+   "name": "Crux",
+   "english": "Southern Cross",
+   "lines": [
+    [
+     "hyg-60893",
+     "hyg-60530"
+    ],
+    [
+     "hyg-62239",
+     "hyg-59565"
+    ]
+   ],
+   "stars": [
+    "hyg-59565",
+    "hyg-60530",
+    "hyg-60893",
+    "hyg-62239"
+   ]
+  },
+  {
+   "id": "constellation-cyg",
+   "abbreviation": "Cyg",
+   "name": "Cygnus",
+   "english": "Swan",
+   "lines": [
+    [
+     "hyg-94484",
+     "hyg-95554",
+     "hyg-96858",
+     "hyg-100128",
+     "hyg-101767"
+    ],
+    [
+     "hyg-100128",
+     "hyg-102157",
+     "hyg-104394",
+     "hyg-106967"
+    ],
+    [
+     "hyg-100128",
+     "hyg-97799",
+     "hyg-95648"
+    ]
+   ],
+   "stars": [
+    "hyg-100128",
+    "hyg-101767",
+    "hyg-102157",
+    "hyg-104394",
+    "hyg-106967",
+    "hyg-94484",
+    "hyg-95554",
+    "hyg-95648",
+    "hyg-96858",
+    "hyg-97799"
+   ]
+  },
+  {
+   "id": "constellation-del",
+   "abbreviation": "Del",
+   "name": "Delphinus",
+   "english": "Dolphin",
+   "lines": [
+    [
+     "hyg-101095",
+     "hyg-101442",
+     "hyg-101629",
+     "hyg-102201",
+     "hyg-101950",
+     "hyg-101442"
+    ]
+   ],
+   "stars": [
+    "hyg-101095",
+    "hyg-101442",
+    "hyg-101629",
+    "hyg-101950",
+    "hyg-102201"
+   ]
+  },
+  {
+   "id": "constellation-dor",
+   "abbreviation": "Dor",
+   "name": "Dorado",
+   "english": "Swordfish",
+   "lines": [
+    [
+     "hyg-27034",
+     "hyg-27821",
+     "hyg-26004",
+     "hyg-27034"
+    ],
+    [
+     "hyg-26004",
+     "hyg-21228",
+     "hyg-19843"
+    ]
+   ],
+   "stars": [
+    "hyg-19843",
+    "hyg-21228",
+    "hyg-26004",
+    "hyg-27034",
+    "hyg-27821"
+   ]
+  },
+  {
+   "id": "constellation-dra",
+   "abbreviation": "Dra",
+   "name": "Draco",
+   "english": "Dragon",
+   "lines": [
+    [
+     "hyg-87314",
+     "hyg-87561",
+     "hyg-85410",
+     "hyg-85567",
+     "hyg-87314",
+     "hyg-94081",
+     "hyg-97124",
+     "hyg-94352",
+     "hyg-89660",
+     "hyg-83638",
+     "hyg-80089",
+     "hyg-78290",
+     "hyg-75229",
+     "hyg-68537",
+     "hyg-61088",
+     "hyg-56044"
+    ]
+   ],
+   "stars": [
+    "hyg-56044",
+    "hyg-61088",
+    "hyg-68537",
+    "hyg-75229",
+    "hyg-78290",
+    "hyg-80089",
+    "hyg-83638",
+    "hyg-85410",
+    "hyg-85567",
+    "hyg-87314",
+    "hyg-87561",
+    "hyg-89660",
+    "hyg-94081",
+    "hyg-94352",
+    "hyg-97124"
+   ]
+  },
+  {
+   "id": "constellation-equ",
+   "abbreviation": "Equ",
+   "name": "Equuleus",
+   "english": "Little Horse",
+   "lines": [
+    [
+     "hyg-104184",
+     "hyg-104520",
+     "hyg-105229",
+     "hyg-104649",
+     "hyg-104184"
+    ]
+   ],
+   "stars": [
+    "hyg-104184",
+    "hyg-104520",
+    "hyg-104649",
+    "hyg-105229"
+   ]
+  },
+  {
+   "id": "constellation-eri",
+   "abbreviation": "Eri",
+   "name": "Eridanus",
+   "english": "Eridanus",
+   "lines": [
+    [
+     "hyg-7574",
+     "hyg-8989",
+     "hyg-10578",
+     "hyg-11380",
+     "hyg-12381",
+     "hyg-12452",
+     "hyg-13813",
+     "hyg-15471",
+     "hyg-17757",
+     "hyg-17833",
+     "hyg-19992",
+     "hyg-20483",
+     "hyg-21340",
+     "hyg-17609",
+     "hyg-16570",
+     "hyg-15436",
+     "hyg-14112",
+     "hyg-12810",
+     "hyg-13667",
+     "hyg-15159",
+     "hyg-16496",
+     "hyg-17336",
+     "hyg-21391",
+     "hyg-22056",
+     "hyg-22648",
+     "hyg-23820",
+     "hyg-23917",
+     "hyg-21541"
+    ]
+   ],
+   "stars": [
+    "hyg-10578",
+    "hyg-11380",
+    "hyg-12381",
+    "hyg-12452",
+    "hyg-12810",
+    "hyg-13667",
+    "hyg-13813",
+    "hyg-14112",
+    "hyg-15159",
+    "hyg-15436",
+    "hyg-15471",
+    "hyg-16496",
+    "hyg-16570",
+    "hyg-17336",
+    "hyg-17609",
+    "hyg-17757",
+    "hyg-17833",
+    "hyg-19992",
+    "hyg-20483",
+    "hyg-21340",
+    "hyg-21391",
+    "hyg-21541",
+    "hyg-22056",
+    "hyg-22648",
+    "hyg-23820",
+    "hyg-23917",
+    "hyg-7574",
+    "hyg-8989"
+   ]
+  },
+  {
+   "id": "constellation-for",
+   "abbreviation": "For",
+   "name": "Fornax",
+   "english": "Furnace",
+   "lines": [
+    [
+     "hyg-13114",
+     "hyg-14843"
+    ]
+   ],
+   "stars": [
+    "hyg-13114",
+    "hyg-14843"
+   ]
+  },
+  {
+   "id": "constellation-gem",
+   "abbreviation": "Gem",
+   "name": "Gemini",
+   "english": "Twins",
+   "lines": [
+    [
+     "hyg-31601",
+     "hyg-34000",
+     "hyg-35453",
+     "hyg-35253",
+     "hyg-32276"
+    ],
+    [
+     "hyg-35453",
+     "hyg-36856",
+     "hyg-37633"
+    ],
+    [
+     "hyg-36856",
+     "hyg-37718"
+    ],
+    [
+     "hyg-36856",
+     "hyg-35946",
+     "hyg-34601",
+     "hyg-36744"
+    ],
+    [
+     "hyg-34601",
+     "hyg-32932"
+    ],
+    [
+     "hyg-34601",
+     "hyg-32161",
+     "hyg-30810"
+    ],
+    [
+     "hyg-32161",
+     "hyg-30270",
+     "hyg-29582",
+     "hyg-28664"
+    ]
+   ],
+   "stars": [
+    "hyg-28664",
+    "hyg-29582",
+    "hyg-30270",
+    "hyg-30810",
+    "hyg-31601",
+    "hyg-32161",
+    "hyg-32276",
+    "hyg-32932",
+    "hyg-34000",
+    "hyg-34601",
+    "hyg-35253",
+    "hyg-35453",
+    "hyg-35946",
+    "hyg-36744",
+    "hyg-36856",
+    "hyg-37633",
+    "hyg-37718"
+   ]
+  },
+  {
+   "id": "constellation-gru",
+   "abbreviation": "Gru",
+   "name": "Grus",
+   "english": "Crane",
+   "lines": [
+    [
+     "hyg-113770",
+     "hyg-110650",
+     "hyg-108922",
+     "hyg-111768",
+     "hyg-114059",
+     "hyg-113770"
+    ],
+    [
+     "hyg-111768",
+     "hyg-113278"
+    ],
+    [
+     "hyg-111768",
+     "hyg-112263"
+    ],
+    [
+     "hyg-108922",
+     "hyg-108765",
+     "hyg-107742"
+    ]
+   ],
+   "stars": [
+    "hyg-107742",
+    "hyg-108765",
+    "hyg-108922",
+    "hyg-110650",
+    "hyg-111768",
+    "hyg-112263",
+    "hyg-113278",
+    "hyg-113770",
+    "hyg-114059"
+   ]
+  },
+  {
+   "id": "constellation-her",
+   "abbreviation": "Her",
+   "name": "Hercules",
+   "english": "Hercules",
+   "lines": [
+    [
+     "hyg-86148",
+     "hyg-87537",
+     "hyg-84853",
+     "hyg-84348",
+     "hyg-84122",
+     "hyg-81583",
+     "hyg-80880",
+     "hyg-79750",
+     "hyg-77524"
+    ],
+    [
+     "hyg-81583",
+     "hyg-81444",
+     "hyg-80571",
+     "hyg-79928"
+    ],
+    [
+     "hyg-81444",
+     "hyg-82952",
+     "hyg-85433",
+     "hyg-84121"
+    ],
+    [
+     "hyg-86705",
+     "hyg-87661",
+     "hyg-88517"
+    ],
+    [
+     "hyg-82952",
+     "hyg-84122"
+    ],
+    [
+     "hyg-86705",
+     "hyg-85433"
+    ]
+   ],
+   "stars": [
+    "hyg-77524",
+    "hyg-79750",
+    "hyg-79928",
+    "hyg-80571",
+    "hyg-80880",
+    "hyg-81444",
+    "hyg-81583",
+    "hyg-82952",
+    "hyg-84121",
+    "hyg-84122",
+    "hyg-84348",
+    "hyg-84853",
+    "hyg-85433",
+    "hyg-86148",
+    "hyg-86705",
+    "hyg-87537",
+    "hyg-87661",
+    "hyg-88517"
+   ]
+  },
+  {
+   "id": "constellation-hor",
+   "abbreviation": "Hor",
+   "name": "Horologium",
+   "english": "Clock",
+   "lines": [
+    [
+     "hyg-19697",
+     "hyg-12451",
+     "hyg-14206"
+    ]
+   ],
+   "stars": [
+    "hyg-12451",
+    "hyg-14206",
+    "hyg-19697"
+   ]
+  },
+  {
+   "id": "constellation-hya",
+   "abbreviation": "Hya",
+   "name": "Hydra",
+   "english": "Water Snake",
+   "lines": [
+    [
+     "hyg-42680",
+     "hyg-42283",
+     "hyg-42195",
+     "hyg-42990",
+     "hyg-43113",
+     "hyg-42680"
+    ],
+    [
+     "hyg-43113",
+     "hyg-43689",
+     "hyg-45204",
+     "hyg-46643",
+     "hyg-46376",
+     "hyg-46259",
+     "hyg-45620",
+     "hyg-47318",
+     "hyg-48219",
+     "hyg-49700",
+     "hyg-50924",
+     "hyg-52789",
+     "hyg-54046",
+     "hyg-56174",
+     "hyg-57763",
+     "hyg-63963",
+     "hyg-64758",
+     "hyg-68675",
+     "hyg-69193",
+     "hyg-70083",
+     "hyg-72345"
+    ]
+   ],
+   "stars": [
+    "hyg-42195",
+    "hyg-42283",
+    "hyg-42680",
+    "hyg-42990",
+    "hyg-43113",
+    "hyg-43689",
+    "hyg-45204",
+    "hyg-45620",
+    "hyg-46259",
+    "hyg-46376",
+    "hyg-46643",
+    "hyg-47318",
+    "hyg-48219",
+    "hyg-49700",
+    "hyg-50924",
+    "hyg-52789",
+    "hyg-54046",
+    "hyg-56174",
+    "hyg-57763",
+    "hyg-63963",
+    "hyg-64758",
+    "hyg-68675",
+    "hyg-69193",
+    "hyg-70083",
+    "hyg-72345"
+   ]
+  },
+  {
+   "id": "constellation-hyi",
+   "abbreviation": "Hyi",
+   "name": "Hydrus",
+   "english": "Lesser Water Snake",
+   "lines": [
+    [
+     "hyg-2016",
+     "hyg-17637",
+     "hyg-12360",
+     "hyg-10975",
+     "hyg-9217"
+    ]
+   ],
+   "stars": [
+    "hyg-10975",
+    "hyg-12360",
+    "hyg-17637",
+    "hyg-2016",
+    "hyg-9217"
+   ]
+  },
+  {
+   "id": "constellation-ind",
+   "abbreviation": "Ind",
+   "name": "Indus",
+   "english": "Indian",
+   "lines": [
+    [
+     "hyg-104979",
+     "hyg-101445",
+     "hyg-102895",
+     "hyg-104979"
+    ]
+   ],
+   "stars": [
+    "hyg-101445",
+    "hyg-102895",
+    "hyg-104979"
+   ]
+  },
+  {
+   "id": "constellation-lac",
+   "abbreviation": "Lac",
+   "name": "Lacerta",
+   "english": "Lizard",
+   "lines": [
+    [
+     "hyg-109591",
+     "hyg-110757",
+     "hyg-110675",
+     "hyg-110263",
+     "hyg-110192",
+     "hyg-110822",
+     "hyg-110675"
+    ]
+   ],
+   "stars": [
+    "hyg-109591",
+    "hyg-110192",
+    "hyg-110263",
+    "hyg-110675",
+    "hyg-110757",
+    "hyg-110822"
+   ]
+  },
+  {
+   "id": "constellation-leo",
+   "abbreviation": "Leo",
+   "name": "Leo",
+   "english": "Lion",
+   "lines": [
+    [
+     "hyg-57459",
+     "hyg-54718",
+     "hyg-49528",
+     "hyg-49441",
+     "hyg-50440",
+     "hyg-54712",
+     "hyg-57459"
+    ],
+    [
+     "hyg-50440",
+     "hyg-50193",
+     "hyg-48318",
+     "hyg-47772"
+    ],
+    [
+     "hyg-54712",
+     "hyg-54718"
+    ]
+   ],
+   "stars": [
+    "hyg-47772",
+    "hyg-48318",
+    "hyg-49441",
+    "hyg-49528",
+    "hyg-50193",
+    "hyg-50440",
+    "hyg-54712",
+    "hyg-54718",
+    "hyg-57459"
+   ]
+  },
+  {
+   "id": "constellation-lmi",
+   "abbreviation": "LMi",
+   "name": "Leo Minor",
+   "english": "Lesser Lion",
+   "lines": [
+    [
+     "hyg-53075",
+     "hyg-51089",
+     "hyg-49451",
+     "hyg-46819"
+    ],
+    [
+     "hyg-49451",
+     "hyg-53075"
+    ]
+   ],
+   "stars": [
+    "hyg-46819",
+    "hyg-49451",
+    "hyg-51089",
+    "hyg-53075"
+   ]
+  },
+  {
+   "id": "constellation-lep",
+   "abbreviation": "Lep",
+   "name": "Lepus",
+   "english": "Hare",
+   "lines": [
+    [
+     "hyg-28837",
+     "hyg-28032",
+     "hyg-27220",
+     "hyg-25920",
+     "hyg-24249"
+    ],
+    [
+     "hyg-25920",
+     "hyg-27585",
+     "hyg-27006",
+     "hyg-25542",
+     "hyg-23630"
+    ],
+    [
+     "hyg-25920",
+     "hyg-25542"
+    ],
+    [
+     "hyg-24249",
+     "hyg-24785"
+    ],
+    [
+     "hyg-24249",
+     "hyg-24270"
+    ],
+    [
+     "hyg-23630",
+     "hyg-24249"
+    ],
+    [
+     "hyg-24270",
+     "hyg-24187"
+    ],
+    [
+     "hyg-24785",
+     "hyg-24813"
+    ]
+   ],
+   "stars": [
+    "hyg-23630",
+    "hyg-24187",
+    "hyg-24249",
+    "hyg-24270",
+    "hyg-24785",
+    "hyg-24813",
+    "hyg-25542",
+    "hyg-25920",
+    "hyg-27006",
+    "hyg-27220",
+    "hyg-27585",
+    "hyg-28032",
+    "hyg-28837"
+   ]
+  },
+  {
+   "id": "constellation-lib",
+   "abbreviation": "Lib",
+   "name": "Libra",
+   "english": "Scales",
+   "lines": [
+    [
+     "hyg-77617",
+     "hyg-76100",
+     "hyg-74556",
+     "hyg-72396",
+     "hyg-73486",
+     "hyg-76100"
+    ]
+   ],
+   "stars": [
+    "hyg-72396",
+    "hyg-73486",
+    "hyg-74556",
+    "hyg-76100",
+    "hyg-77617"
+   ]
+  },
+  {
+   "id": "constellation-lup",
+   "abbreviation": "Lup",
+   "name": "Lupus",
+   "english": "Wolf",
+   "lines": [
+    [
+     "hyg-77398",
+     "hyg-78730",
+     "hyg-78148",
+     "hyg-77398"
+    ],
+    [
+     "hyg-78148",
+     "hyg-76065",
+     "hyg-74912",
+     "hyg-74948"
+    ],
+    [
+     "hyg-74912",
+     "hyg-73046"
+    ],
+    [
+     "hyg-76065",
+     "hyg-76317",
+     "hyg-74167",
+     "hyg-71634"
+    ],
+    [
+     "hyg-74167",
+     "hyg-71310"
+    ],
+    [
+     "hyg-71634",
+     "hyg-70353"
+    ],
+    [
+     "hyg-71634",
+     "hyg-73046"
+    ]
+   ],
+   "stars": [
+    "hyg-70353",
+    "hyg-71310",
+    "hyg-71634",
+    "hyg-73046",
+    "hyg-74167",
+    "hyg-74912",
+    "hyg-74948",
+    "hyg-76065",
+    "hyg-76317",
+    "hyg-77398",
+    "hyg-78148",
+    "hyg-78730"
+   ]
+  },
+  {
+   "id": "constellation-lyn",
+   "abbreviation": "Lyn",
+   "name": "Lynx",
+   "english": "Lynx",
+   "lines": [
+    [
+     "hyg-45728",
+     "hyg-45557",
+     "hyg-44572",
+     "hyg-44120",
+     "hyg-40959",
+     "hyg-36044",
+     "hyg-33362",
+     "hyg-29987"
+    ]
+   ],
+   "stars": [
+    "hyg-29987",
+    "hyg-33362",
+    "hyg-36044",
+    "hyg-40959",
+    "hyg-44120",
+    "hyg-44572",
+    "hyg-45557",
+    "hyg-45728"
+   ]
+  },
+  {
+   "id": "constellation-lyr",
+   "abbreviation": "Lyr",
+   "name": "Lyra",
+   "english": "Lyre",
+   "lines": [
+    [
+     "hyg-90979",
+     "hyg-91684",
+     "hyg-92133",
+     "hyg-92902",
+     "hyg-92502",
+     "hyg-91684"
+    ]
+   ],
+   "stars": [
+    "hyg-90979",
+    "hyg-91684",
+    "hyg-92133",
+    "hyg-92502",
+    "hyg-92902"
+   ]
+  },
+  {
+   "id": "constellation-men",
+   "abbreviation": "Men",
+   "name": "Mensa",
+   "english": "Table Mountain",
+   "lines": [
+    [
+     "hyg-25853",
+     "hyg-21896"
+    ]
+   ],
+   "stars": [
+    "hyg-21896",
+    "hyg-25853"
+   ]
+  },
+  {
+   "id": "constellation-mic",
+   "abbreviation": "Mic",
+   "name": "Microscopium",
+   "english": "Microscope",
+   "lines": [
+    [
+     "hyg-104802",
+     "hyg-103406",
+     "hyg-102500"
+    ]
+   ],
+   "stars": [
+    "hyg-102500",
+    "hyg-103406",
+    "hyg-104802"
+   ]
+  },
+  {
+   "id": "constellation-mon",
+   "abbreviation": "Mon",
+   "name": "Monoceros",
+   "english": "Unicorn",
+   "lines": [
+    [
+     "hyg-29578",
+     "hyg-34677"
+    ],
+    [
+     "hyg-30794",
+     "hyg-34677",
+     "hyg-32447",
+     "hyg-30346",
+     "hyg-31139",
+     "hyg-31895"
+    ],
+    [
+     "hyg-32447",
+     "hyg-31895",
+     "hyg-30592"
+    ],
+    [
+     "hyg-34677",
+     "hyg-39100",
+     "hyg-39750"
+    ],
+    [
+     "hyg-39100",
+     "hyg-37340"
+    ]
+   ],
+   "stars": [
+    "hyg-29578",
+    "hyg-30346",
+    "hyg-30592",
+    "hyg-30794",
+    "hyg-31139",
+    "hyg-31895",
+    "hyg-32447",
+    "hyg-34677",
+    "hyg-37340",
+    "hyg-39100",
+    "hyg-39750"
+   ]
+  },
+  {
+   "id": "constellation-mus",
+   "abbreviation": "Mus",
+   "name": "Musca",
+   "english": "Fly",
+   "lines": [
+    [
+     "hyg-62127",
+     "hyg-57190",
+     "hyg-61008",
+     "hyg-61392",
+     "hyg-62127"
+    ]
+   ],
+   "stars": [
+    "hyg-57190",
+    "hyg-61008",
+    "hyg-61392",
+    "hyg-62127"
+   ]
+  },
+  {
+   "id": "constellation-nor",
+   "abbreviation": "Nor",
+   "name": "Norma",
+   "english": "Carpenter's Square",
+   "lines": [
+    [
+     "hyg-79270",
+     "hyg-79759",
+     "hyg-80339",
+     "hyg-78400",
+     "hyg-79759"
+    ],
+    [
+     "hyg-78400",
+     "hyg-79270"
+    ]
+   ],
+   "stars": [
+    "hyg-78400",
+    "hyg-79270",
+    "hyg-79759",
+    "hyg-80339"
+   ]
+  },
+  {
+   "id": "constellation-oct",
+   "abbreviation": "Oct",
+   "name": "Octans",
+   "english": "Octant",
+   "lines": [
+    [
+     "hyg-106746",
+     "hyg-112050",
+     "hyg-70415",
+     "hyg-106746"
+    ]
+   ],
+   "stars": [
+    "hyg-106746",
+    "hyg-112050",
+    "hyg-70415"
+   ]
+  },
+  {
+   "id": "constellation-oph",
+   "abbreviation": "Oph",
+   "name": "Ophiuchus",
+   "english": "Serpent Bearer",
+   "lines": [
+    [
+     "hyg-85769",
+     "hyg-86475"
+    ],
+    [
+     "hyg-83755",
+     "hyg-86475"
+    ],
+    [
+     "hyg-85769",
+     "hyg-82745",
+     "hyg-79640",
+     "hyg-81130",
+     "hyg-83755",
+     "hyg-85494"
+    ]
+   ],
+   "stars": [
+    "hyg-79640",
+    "hyg-81130",
+    "hyg-82745",
+    "hyg-83755",
+    "hyg-85494",
+    "hyg-85769",
+    "hyg-86475"
+   ]
+  },
+  {
+   "id": "constellation-ori",
+   "abbreviation": "Ori",
+   "name": "Orion",
+   "english": "Orion",
+   "lines": [
+    [
+     "hyg-26662",
+     "hyg-26246",
+     "hyg-25865"
+    ],
+    [
+     "hyg-29361",
+     "hyg-29353"
+    ],
+    [
+     "hyg-29361",
+     "hyg-28645",
+     "hyg-27844"
+    ],
+    [
+     "hyg-29353",
+     "hyg-28966",
+     "hyg-27844"
+    ],
+    [
+     "hyg-29353",
+     "hyg-28543",
+     "hyg-27919",
+     "hyg-26662",
+     "hyg-27298",
+     "hyg-24378",
+     "hyg-25865",
+     "hyg-25273",
+     "hyg-26142",
+     "hyg-27919"
+    ],
+    [
+     "hyg-25273",
+     "hyg-22396",
+     "hyg-22496",
+     "hyg-22677",
+     "hyg-22744",
+     "hyg-23069"
+    ],
+    [
+     "hyg-22396",
+     "hyg-22456",
+     "hyg-22792"
+    ],
+    [
+     "hyg-28966",
+     "hyg-28543"
+    ]
+   ],
+   "stars": [
+    "hyg-22396",
+    "hyg-22456",
+    "hyg-22496",
+    "hyg-22677",
+    "hyg-22744",
+    "hyg-22792",
+    "hyg-23069",
+    "hyg-24378",
+    "hyg-25273",
+    "hyg-25865",
+    "hyg-26142",
+    "hyg-26246",
+    "hyg-26662",
+    "hyg-27298",
+    "hyg-27844",
+    "hyg-27919",
+    "hyg-28543",
+    "hyg-28645",
+    "hyg-28966",
+    "hyg-29353",
+    "hyg-29361"
+   ]
+  },
+  {
+   "id": "constellation-pav",
+   "abbreviation": "Pav",
+   "name": "Pavo",
+   "english": "Peacock",
+   "lines": [
+    [
+     "hyg-100425",
+     "hyg-105519",
+     "hyg-102064",
+     "hyg-98924",
+     "hyg-100425"
+    ],
+    [
+     "hyg-98924",
+     "hyg-98184",
+     "hyg-91507",
+     "hyg-92723",
+     "hyg-98924"
+    ],
+    [
+     "hyg-92723",
+     "hyg-92319",
+     "hyg-89819",
+     "hyg-88589",
+     "hyg-92319"
+    ],
+    [
+     "hyg-88589",
+     "hyg-86661"
+    ]
+   ],
+   "stars": [
+    "hyg-100425",
+    "hyg-102064",
+    "hyg-105519",
+    "hyg-86661",
+    "hyg-88589",
+    "hyg-89819",
+    "hyg-91507",
+    "hyg-92319",
+    "hyg-92723",
+    "hyg-98184",
+    "hyg-98924"
+   ]
+  },
+  {
+   "id": "constellation-peg",
+   "abbreviation": "Peg",
+   "name": "Pegasus",
+   "english": "Pegasus",
+   "lines": [
+    [
+     "hyg-1065",
+     "hyg-113603"
+    ],
+    [
+     "hyg-113521",
+     "hyg-111804",
+     "hyg-109006"
+    ],
+    [
+     "hyg-113521",
+     "hyg-112389",
+     "hyg-112084",
+     "hyg-108830",
+     "hyg-107011"
+    ],
+    [
+     "hyg-113603",
+     "hyg-112090",
+     "hyg-111676",
+     "hyg-109081",
+     "hyg-106972"
+    ],
+    [
+     "hyg-676",
+     "hyg-113521"
+    ],
+    [
+     "hyg-676",
+     "hyg-1065"
+    ],
+    [
+     "hyg-113521",
+     "hyg-113603"
+    ]
+   ],
+   "stars": [
+    "hyg-1065",
+    "hyg-106972",
+    "hyg-107011",
+    "hyg-108830",
+    "hyg-109006",
+    "hyg-109081",
+    "hyg-111676",
+    "hyg-111804",
+    "hyg-112084",
+    "hyg-112090",
+    "hyg-112389",
+    "hyg-113521",
+    "hyg-113603",
+    "hyg-676"
+   ]
+  },
+  {
+   "id": "constellation-per",
+   "abbreviation": "Per",
+   "name": "Perseus",
+   "english": "Perseus",
+   "lines": [
+    [
+     "hyg-17406",
+     "hyg-18201",
+     "hyg-18567",
+     "hyg-18485",
+     "hyg-17316",
+     "hyg-15824",
+     "hyg-14292",
+     "hyg-13234"
+    ],
+    [
+     "hyg-15824",
+     "hyg-14540",
+     "hyg-14318",
+     "hyg-13221"
+    ]
+   ],
+   "stars": [
+    "hyg-13221",
+    "hyg-13234",
+    "hyg-14292",
+    "hyg-14318",
+    "hyg-14540",
+    "hyg-15824",
+    "hyg-17316",
+    "hyg-17406",
+    "hyg-18201",
+    "hyg-18485",
+    "hyg-18567"
+   ]
+  },
+  {
+   "id": "constellation-phe",
+   "abbreviation": "Phe",
+   "name": "Phoenix",
+   "english": "Phoenix",
+   "lines": [
+    [
+     "hyg-5337",
+     "hyg-5154",
+     "hyg-2069",
+     "hyg-5337"
+    ],
+    [
+     "hyg-5154",
+     "hyg-7068",
+     "hyg-8818",
+     "hyg-5154",
+     "hyg-6853",
+     "hyg-2069",
+     "hyg-2076",
+     "hyg-763",
+     "hyg-2069"
+    ]
+   ],
+   "stars": [
+    "hyg-2069",
+    "hyg-2076",
+    "hyg-5154",
+    "hyg-5337",
+    "hyg-6853",
+    "hyg-7068",
+    "hyg-763",
+    "hyg-8818"
+   ]
+  },
+  {
+   "id": "constellation-pic",
+   "abbreviation": "Pic",
+   "name": "Pictor",
+   "english": "Painter's Easel",
+   "lines": [
+    [
+     "hyg-32521",
+     "hyg-27461",
+     "hyg-27253"
+    ]
+   ],
+   "stars": [
+    "hyg-27253",
+    "hyg-27461",
+    "hyg-32521"
+   ]
+  },
+  {
+   "id": "constellation-psc",
+   "abbreviation": "Psc",
+   "name": "Pisces",
+   "english": "Fishes",
+   "lines": [
+    [
+     "hyg-4879",
+     "hyg-5730"
+    ],
+    [
+     "hyg-4879",
+     "hyg-6179",
+     "hyg-5730",
+     "hyg-7083",
+     "hyg-8183",
+     "hyg-9467",
+     "hyg-8814",
+     "hyg-7869",
+     "hyg-6993",
+     "hyg-4896",
+     "hyg-3752",
+     "hyg-1641",
+     "hyg-117900",
+     "hyg-116405",
+     "hyg-116878",
+     "hyg-116562",
+     "hyg-115376",
+     "hyg-114609",
+     "hyg-114864",
+     "hyg-115465",
+     "hyg-116405"
+    ]
+   ],
+   "stars": [
+    "hyg-114609",
+    "hyg-114864",
+    "hyg-115376",
+    "hyg-115465",
+    "hyg-116405",
+    "hyg-116562",
+    "hyg-116878",
+    "hyg-117900",
+    "hyg-1641",
+    "hyg-3752",
+    "hyg-4879",
+    "hyg-4896",
+    "hyg-5730",
+    "hyg-6179",
+    "hyg-6993",
+    "hyg-7083",
+    "hyg-7869",
+    "hyg-8183",
+    "hyg-8814",
+    "hyg-9467"
+   ]
+  },
+  {
+   "id": "constellation-psa",
+   "abbreviation": "PsA",
+   "name": "Piscis Austrinus",
+   "english": "Southern Fish",
+   "lines": [
+    [
+     "hyg-113008",
+     "hyg-111601",
+     "hyg-108316",
+     "hyg-107265",
+     "hyg-109076",
+     "hyg-110841",
+     "hyg-112886"
+    ]
+   ],
+   "stars": [
+    "hyg-107265",
+    "hyg-108316",
+    "hyg-109076",
+    "hyg-110841",
+    "hyg-111601",
+    "hyg-112886",
+    "hyg-113008"
+   ]
+  },
+  {
+   "id": "constellation-pup",
+   "abbreviation": "Pup",
+   "name": "Puppis",
+   "english": "Stern",
+   "lines": [
+    [
+     "hyg-39644",
+     "hyg-38038",
+     "hyg-35169",
+     "hyg-31605",
+     "hyg-32682",
+     "hyg-36274",
+     "hyg-39318",
+     "hyg-39644"
+    ]
+   ],
+   "stars": [
+    "hyg-31605",
+    "hyg-32682",
+    "hyg-35169",
+    "hyg-36274",
+    "hyg-38038",
+    "hyg-39318",
+    "hyg-39644"
+   ]
+  },
+  {
+   "id": "constellation-pyx",
+   "abbreviation": "Pyx",
+   "name": "Pyxis",
+   "english": "Mariner Compass",
+   "lines": [
+    [
+     "hyg-42396",
+     "hyg-42709",
+     "hyg-43286"
+    ]
+   ],
+   "stars": [
+    "hyg-42396",
+    "hyg-42709",
+    "hyg-43286"
+   ]
+  },
+  {
+   "id": "constellation-ret",
+   "abbreviation": "Ret",
+   "name": "Reticulum",
+   "english": "Reticle",
+   "lines": [
+    [
+     "hyg-19730",
+     "hyg-19871",
+     "hyg-18550",
+     "hyg-17398",
+     "hyg-19730"
+    ]
+   ],
+   "stars": [
+    "hyg-17398",
+    "hyg-18550",
+    "hyg-19730",
+    "hyg-19871"
+   ]
+  },
+  {
+   "id": "constellation-sge",
+   "abbreviation": "Sge",
+   "name": "Sagitta",
+   "english": "Arrow",
+   "lines": [
+    [
+     "hyg-96530",
+     "hyg-97056",
+     "hyg-96450"
+    ],
+    [
+     "hyg-97056",
+     "hyg-98026",
+     "hyg-98604"
+    ]
+   ],
+   "stars": [
+    "hyg-96450",
+    "hyg-96530",
+    "hyg-97056",
+    "hyg-98026",
+    "hyg-98604"
+   ]
+  },
+  {
+   "id": "constellation-sgr",
+   "abbreviation": "Sgr",
+   "name": "Sagittarius",
+   "english": "Archer",
+   "lines": [
+    [
+     "hyg-89653",
+     "hyg-90217"
+    ],
+    [
+     "hyg-89364",
+     "hyg-89906",
+     "hyg-88361",
+     "hyg-86803"
+    ],
+    [
+     "hyg-88361",
+     "hyg-89653",
+     "hyg-89906",
+     "hyg-93213",
+     "hyg-91754",
+     "hyg-89653"
+    ],
+    [
+     "hyg-91754",
+     "hyg-90217",
+     "hyg-89064"
+    ],
+    [
+     "hyg-93213",
+     "hyg-93569",
+     "hyg-92564",
+     "hyg-91754"
+    ],
+    [
+     "hyg-92564",
+     "hyg-92793",
+     "hyg-93388",
+     "hyg-93846",
+     "hyg-94525",
+     "hyg-94873"
+    ],
+    [
+     "hyg-93569",
+     "hyg-96104",
+     "hyg-98375",
+     "hyg-98101",
+     "hyg-97721",
+     "hyg-95052"
+    ],
+    [
+     "hyg-97721",
+     "hyg-94999"
+    ]
+   ],
+   "stars": [
+    "hyg-86803",
+    "hyg-88361",
+    "hyg-89064",
+    "hyg-89364",
+    "hyg-89653",
+    "hyg-89906",
+    "hyg-90217",
+    "hyg-91754",
+    "hyg-92564",
+    "hyg-92793",
+    "hyg-93213",
+    "hyg-93388",
+    "hyg-93569",
+    "hyg-93846",
+    "hyg-94525",
+    "hyg-94873",
+    "hyg-94999",
+    "hyg-95052",
+    "hyg-96104",
+    "hyg-97721",
+    "hyg-98101",
+    "hyg-98375"
+   ]
+  },
+  {
+   "id": "constellation-sco",
+   "abbreviation": "Sco",
+   "name": "Scorpius",
+   "english": "Scorpion",
+   "lines": [
+    [
+     "hyg-85665",
+     "hyg-86403",
+     "hyg-86804",
+     "hyg-85965",
+     "hyg-83885",
+     "hyg-82419",
+     "hyg-82263",
+     "hyg-82144",
+     "hyg-81020",
+     "hyg-80519",
+     "hyg-78165"
+    ],
+    [
+     "hyg-80519",
+     "hyg-78029"
+    ],
+    [
+     "hyg-80519",
+     "hyg-78580"
+    ]
+   ],
+   "stars": [
+    "hyg-78029",
+    "hyg-78165",
+    "hyg-78580",
+    "hyg-80519",
+    "hyg-81020",
+    "hyg-82144",
+    "hyg-82263",
+    "hyg-82419",
+    "hyg-83885",
+    "hyg-85665",
+    "hyg-85965",
+    "hyg-86403",
+    "hyg-86804"
+   ]
+  },
+  {
+   "id": "constellation-scl",
+   "abbreviation": "Scl",
+   "name": "Sculptor",
+   "english": "Sculptor",
+   "lines": [
+    [
+     "hyg-115865",
+     "hyg-4567",
+     "hyg-114740",
+     "hyg-115865"
+    ]
+   ],
+   "stars": [
+    "hyg-114740",
+    "hyg-115865",
+    "hyg-4567"
+   ]
+  },
+  {
+   "id": "constellation-sct",
+   "abbreviation": "Sct",
+   "name": "Scutum",
+   "english": "Shield",
+   "lines": [
+    [
+     "hyg-91888",
+     "hyg-91915",
+     "hyg-92524",
+     "hyg-90315",
+     "hyg-90835",
+     "hyg-91888"
+    ]
+   ],
+   "stars": [
+    "hyg-90315",
+    "hyg-90835",
+    "hyg-91888",
+    "hyg-91915",
+    "hyg-92524"
+   ]
+  },
+  {
+   "id": "constellation-ser",
+   "abbreviation": "Ser",
+   "name": "Serpens",
+   "english": "Serpent",
+   "lines": [
+    [
+     "hyg-79352",
+     "hyg-77280",
+     "hyg-77386",
+     "hyg-76835",
+     "hyg-76044",
+     "hyg-76997",
+     "hyg-77836",
+     "hyg-77214",
+     "hyg-76997"
+    ],
+    [
+     "hyg-92654",
+     "hyg-90162",
+     "hyg-89684",
+     "hyg-88395",
+     "hyg-87775",
+     "hyg-86298",
+     "hyg-85998",
+     "hyg-84622"
+    ]
+   ],
+   "stars": [
+    "hyg-76044",
+    "hyg-76835",
+    "hyg-76997",
+    "hyg-77214",
+    "hyg-77280",
+    "hyg-77386",
+    "hyg-77836",
+    "hyg-79352",
+    "hyg-84622",
+    "hyg-85998",
+    "hyg-86298",
+    "hyg-87775",
+    "hyg-88395",
+    "hyg-89684",
+    "hyg-90162",
+    "hyg-92654"
+   ]
+  },
+  {
+   "id": "constellation-sex",
+   "abbreviation": "Sex",
+   "name": "Sextans",
+   "english": "Sextant",
+   "lines": [
+    [
+     "hyg-51290",
+     "hyg-49500"
+    ]
+   ],
+   "stars": [
+    "hyg-49500",
+    "hyg-51290"
+   ]
+  },
+  {
+   "id": "constellation-tau",
+   "abbreviation": "Tau",
+   "name": "Taurus",
+   "english": "Bull",
+   "lines": [
+    [
+     "hyg-25364",
+     "hyg-21828",
+     "hyg-20837"
+    ],
+    [
+     "hyg-21368",
+     "hyg-26386"
+    ],
+    [
+     "hyg-20155",
+     "hyg-20405"
+    ],
+    [
+     "hyg-20155",
+     "hyg-18677",
+     "hyg-15861"
+    ],
+    [
+     "hyg-21368",
+     "hyg-20837"
+    ],
+    [
+     "hyg-21368",
+     "hyg-20842",
+     "hyg-20155"
+    ],
+    [
+     "hyg-20837",
+     "hyg-20597",
+     "hyg-20405",
+     "hyg-17805"
+    ]
+   ],
+   "stars": [
+    "hyg-15861",
+    "hyg-17805",
+    "hyg-18677",
+    "hyg-20155",
+    "hyg-20405",
+    "hyg-20597",
+    "hyg-20837",
+    "hyg-20842",
+    "hyg-21368",
+    "hyg-21828",
+    "hyg-25364",
+    "hyg-26386"
+   ]
+  },
+  {
+   "id": "constellation-tel",
+   "abbreviation": "Tel",
+   "name": "Telescopium",
+   "english": "Telescope",
+   "lines": [
+    [
+     "hyg-90288",
+     "hyg-90143"
+    ]
+   ],
+   "stars": [
+    "hyg-90143",
+    "hyg-90288"
+   ]
+  },
+  {
+   "id": "constellation-tri",
+   "abbreviation": "Tri",
+   "name": "Triangulum",
+   "english": "Triangle",
+   "lines": [
+    [
+     "hyg-10645",
+     "hyg-10041",
+     "hyg-8777",
+     "hyg-10645"
+    ]
+   ],
+   "stars": [
+    "hyg-10041",
+    "hyg-10645",
+    "hyg-8777"
+   ]
+  },
+  {
+   "id": "constellation-tra",
+   "abbreviation": "TrA",
+   "name": "Triangulum Australe",
+   "english": "Southern Triangle",
+   "lines": [
+    [
+     "hyg-82022",
+     "hyg-74717",
+     "hyg-77716",
+     "hyg-82022"
+    ]
+   ],
+   "stars": [
+    "hyg-74717",
+    "hyg-77716",
+    "hyg-82022"
+   ]
+  },
+  {
+   "id": "constellation-tuc",
+   "abbreviation": "Tuc",
+   "name": "Tucana",
+   "english": "Toucan",
+   "lines": [
+    [
+     "hyg-109784",
+     "hyg-114634",
+     "hyg-1595"
+    ],
+    [
+     "hyg-114634",
+     "hyg-2478"
+    ]
+   ],
+   "stars": [
+    "hyg-109784",
+    "hyg-114634",
+    "hyg-1595",
+    "hyg-2478"
+   ]
+  },
+  {
+   "id": "constellation-uma",
+   "abbreviation": "UMa",
+   "name": "Ursa Major",
+   "english": "Great Bear",
+   "lines": [
+    [
+     "hyg-67088",
+     "hyg-65173",
+     "hyg-62757",
+     "hyg-59592",
+     "hyg-53905",
+     "hyg-53754",
+     "hyg-57828",
+     "hyg-59592"
+    ],
+    [
+     "hyg-57828",
+     "hyg-57226",
+     "hyg-54380",
+     "hyg-50230"
+    ],
+    [
+     "hyg-54380",
+     "hyg-50655"
+    ],
+    [
+     "hyg-53754",
+     "hyg-48265",
+     "hyg-46720",
+     "hyg-44343"
+    ],
+    [
+     "hyg-46720",
+     "hyg-44000"
+    ],
+    [
+     "hyg-48265",
+     "hyg-48182",
+     "hyg-41586",
+     "hyg-46600",
+     "hyg-53905"
+    ]
+   ],
+   "stars": [
+    "hyg-41586",
+    "hyg-44000",
+    "hyg-44343",
+    "hyg-46600",
+    "hyg-46720",
+    "hyg-48182",
+    "hyg-48265",
+    "hyg-50230",
+    "hyg-50655",
+    "hyg-53754",
+    "hyg-53905",
+    "hyg-54380",
+    "hyg-57226",
+    "hyg-57828",
+    "hyg-59592",
+    "hyg-62757",
+    "hyg-65173",
+    "hyg-67088"
+   ]
+  },
+  {
+   "id": "constellation-umi",
+   "abbreviation": "UMi",
+   "name": "Ursa Minor",
+   "english": "Lesser Bear",
+   "lines": [
+    [
+     "hyg-11734",
+     "hyg-85560",
+     "hyg-81830",
+     "hyg-76819",
+     "hyg-79580",
+     "hyg-74868",
+     "hyg-72380",
+     "hyg-76819"
+    ]
+   ],
+   "stars": [
+    "hyg-11734",
+    "hyg-72380",
+    "hyg-74868",
+    "hyg-76819",
+    "hyg-79580",
+    "hyg-81830",
+    "hyg-85560"
+   ]
+  },
+  {
+   "id": "constellation-vel",
+   "abbreviation": "Vel",
+   "name": "Vela",
+   "english": "Sails",
+   "lines": [
+    [
+     "hyg-39840",
+     "hyg-42416",
+     "hyg-42794",
+     "hyg-45809",
+     "hyg-48635",
+     "hyg-52575",
+     "hyg-51837",
+     "hyg-50050",
+     "hyg-46518",
+     "hyg-44689",
+     "hyg-39840"
+    ]
+   ],
+   "stars": [
+    "hyg-39840",
+    "hyg-42416",
+    "hyg-42794",
+    "hyg-44689",
+    "hyg-45809",
+    "hyg-46518",
+    "hyg-48635",
+    "hyg-50050",
+    "hyg-51837",
+    "hyg-52575"
+   ]
+  },
+  {
+   "id": "constellation-vir",
+   "abbreviation": "Vir",
+   "name": "Virgo",
+   "english": "Maiden",
+   "lines": [
+    [
+     "hyg-57208",
+     "hyg-59945",
+     "hyg-61748",
+     "hyg-65269",
+     "hyg-69205",
+     "hyg-69479",
+     "hyg-71731"
+    ],
+    [
+     "hyg-65269",
+     "hyg-66040",
+     "hyg-68302",
+     "hyg-71994"
+    ],
+    [
+     "hyg-66040",
+     "hyg-62890",
+     "hyg-63405"
+    ],
+    [
+     "hyg-62890",
+     "hyg-61748"
+    ]
+   ],
+   "stars": [
+    "hyg-57208",
+    "hyg-59945",
+    "hyg-61748",
+    "hyg-62890",
+    "hyg-63405",
+    "hyg-65269",
+    "hyg-66040",
+    "hyg-68302",
+    "hyg-69205",
+    "hyg-69479",
+    "hyg-71731",
+    "hyg-71994"
+   ]
+  },
+  {
+   "id": "constellation-vol",
+   "abbreviation": "Vol",
+   "name": "Volans",
+   "english": "Flying Fish",
+   "lines": [
+    [
+     "hyg-37397",
+     "hyg-34389",
+     "hyg-39681",
+     "hyg-37397"
+    ],
+    [
+     "hyg-39681",
+     "hyg-35132"
+    ],
+    [
+     "hyg-39681",
+     "hyg-41195",
+     "hyg-44254",
+     "hyg-39681"
+    ]
+   ],
+   "stars": [
+    "hyg-34389",
+    "hyg-35132",
+    "hyg-37397",
+    "hyg-39681",
+    "hyg-41195",
+    "hyg-44254"
+   ]
+  },
+  {
+   "id": "constellation-vul",
+   "abbreviation": "Vul",
+   "name": "Vulpecula",
+   "english": "Fox",
+   "lines": [
+    [
+     "hyg-95473",
+     "hyg-98232"
+    ]
+   ],
+   "stars": [
+    "hyg-95473",
+    "hyg-98232"
+   ]
+  }
+ ]
+}

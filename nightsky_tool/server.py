@@ -17,6 +17,13 @@ from .visibility import score_to_limiting_magnitude
 
 
 STATIC_DIR = Path(__file__).parent / "static"
+CONSTELLATIONS_FILE = Path(__file__).parent / "data" / "constellations.json"
+
+
+def _load_constellations() -> dict[str, Any]:
+    if not CONSTELLATIONS_FILE.exists():
+        return {"metadata": {}, "constellations": []}
+    return json.loads(CONSTELLATIONS_FILE.read_text(encoding="utf-8"))
 
 
 def _safe_print(message: str) -> None:
@@ -90,6 +97,7 @@ def _time_payload(query: dict[str, list[str]], moment: Any) -> dict[str, Any]:
 
 class NightskyRequestHandler(BaseHTTPRequestHandler):
     planner = SkyPlanner()
+    constellations = _load_constellations()
 
     def do_GET(self) -> None:
         parsed = urlparse(self.path)
@@ -102,6 +110,10 @@ class NightskyRequestHandler(BaseHTTPRequestHandler):
             return
         if parsed.path == "/api/reverse":
             self._send_reverse(parse_qs(parsed.query))
+            return
+        if parsed.path == "/api/constellations":
+            # Fixed line figures (star ids); positions come from /api/objects.
+            self._send_json(self.constellations)
             return
         if parsed.path == "/api/config":
             self._send_json(

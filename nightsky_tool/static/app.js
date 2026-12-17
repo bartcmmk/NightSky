@@ -1,5 +1,8 @@
 const state = {
   objects: [],
+  objectsById: new Map(),
+  constellations: [],
+  selectedConstellationId: null,
   selectedId: null,
   hoverId: null,
   zoom: 1,
@@ -43,6 +46,8 @@ const elements = {
   selectionDetails: document.querySelector("#selectionDetails"),
   slewButton: document.querySelector("#slewButton"),
   visibleOnlyInput: document.querySelector("#visibleOnlyInput"),
+  constellationsInput: document.querySelector("#constellationsInput"),
+  constellationLegend: document.querySelector("#constellationLegend"),
   zoomInput: document.querySelector("#zoomInput"),
   visibleCount: document.querySelector("#visibleCount"),
   hoverText: document.querySelector("#hoverText"),
@@ -413,6 +418,7 @@ async function loadSky() {
   // Ignore stale responses when the location/time changed while this request was running.
   if (requestId !== loadSky.requestId) return;
   state.objects = payload.objects;
+  state.objectsById = new Map(state.objects.map((item) => [item.id, item]));
   state.sky = payload.sky || null;
 
   const aboveHorizon = state.objects.filter((item) => item.visible).length;
@@ -538,14 +544,201 @@ function drawSky() {
 
   ctx.clearRect(0, 0, rect.width, rect.height);
   drawGrid();
+  drawConstellations();
   drawCameraMarker();
 
   const detectableOnly = elements.visibleOnlyInput.checked;
-  const drawable = state.objects.filter((item) => !detectableOnly || item.detectable);
+  const constellationStars = shownConstellationStarIds();
+  const drawable = state.objects.filter(
+    (item) => !detectableOnly || item.detectable || (item.visible && constellationStars.has(item.id)),
+  );
 
   for (const item of drawable) {
     drawObject(item);
   }
+  drawConstellationLabels();
+}
+
+/* ------------------------------------------------------------------ */
+/* Constellations                                                      */
+/* ------------------------------------------------------------------ */
+
+const CONSTELLATION_STORAGE_KEY = "nightsky.showConstellations.v1";
+
+async function loadConstellations() {
+  try {
+    const response = await fetch("/api/constellations");
+    const payload = await response.json();
+    state.constellations = payload.constellations || [];
+  } catch (error) {
+    state.constellations = [];
+  }
+  renderSearchResults();
+  drawSky();
+}
+
+function constellationsEnabled() {
+  return elements.constellationsInput.checked;
+}
+
+function shownConstellations() {
+  if (constellationsEnabled()) return state.constellations;
+  const selected = selectedConstellation();
+  return selected ? [selected] : [];
+}
+
+function shownConstellationStarIds() {
+  const ids = new Set();
+  for (const constellation of shownConstellations()) {
+    for (const id of constellation.stars) ids.add(id);
+  }
+  return ids;
+}
+
+function selectedConstellation() {
+  return state.constellations.find((item) => item.id === state.selectedConstellationId) || null;
+}
+
+function constellationStats(constellation) {
+  const stars = constellation.stars.map((id) => state.objectsById.get(id)).filter(Boolean);
+  const aboveHorizon = stars.filter((star) => star.visible);
+  const detectable = stars.filter((star) => star.detectable);
+
+  // Centre: average of the stars' directions (works across the 0/360 azimuth seam).
+  let x = 0;
+  let y = 0;
+  let z = 0;
+  for (const star of stars) {
+    const alt = (star.altitude_deg * Math.PI) / 180;
+    const az = (star.azimuth_deg * Math.PI) / 180;
+    x += Math.cos(alt) * Math.cos(az);
+    y += Math.cos(alt) * Math.sin(az);
+    z += Math.sin(alt);
+  }
+  const centre = stars.length
+    ? {
+        altitude: (Math.atan2(z, Math.hypot(x, y)) * 180) / Math.PI,
+        azimuth: normalizeDegrees((Math.atan2(y, x) * 180) / Math.PI),
+      }
+    : null;
+  const brightest = stars.reduce((best, star) => (!best || star.magnitude < best.magnitude ? star : best), null);
+  return { stars, aboveHorizon, detectable, centre, brightest };
+}
+
+function constellationVisibilityLabel(stats) {
+  if (!stats.stars.length) return "loading";
+  if (!stats.aboveHorizon.length) return "below horizon";
+  if (!stats.detectable.length) return "not visible now (too faint)";
+  return `${stats.detectable.length} of ${stats.stars.length} stars visible`;
+}
+
+function drawConstellations() {
+  const constellations = shownConstellations();
+  if (!constellations.length || !state.objectsById.size) return;
+
+  const { cx, cy, radius } = projectionBounds();
+  ctx.save();
+  // Only draw on the visible sky disc; lines continue cleanly to the horizon.
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.clip();
+  ctx.lineCap = "round";
+
+  for (const constellation of constellations) {
+    const selected = constellation.id === state.selectedConstellationId;
+    for (const line of constellation.lines) {
+      for (let index = 1; index < line.length; index += 1) {
+        const a = state.objectsById.get(line[index - 1]);
+        const b = state.objectsById.get(line[index]);
+        if (!a || !b) continue;
+        if (!a.visible && !b.visible) continue;
+        const visibleNow = a.detectable && b.detectable;
+        const start = project(a);
+        const end = project(b);
+
+        if (visibleNow) {
+          // Light dotted line: both stars can be seen right now.
+          ctx.strokeStyle = selected ? "rgba(170, 215, 255, 1)" : "rgba(150, 200, 255, 0.6)";
+          ctx.lineWidth = selected ? 2.4 : 1.6;
+          ctx.setLineDash([0.5, 5]);
+        } else {
+          // Grey dashed line: at least one star is too faint or below the horizon now.
+          ctx.strokeStyle = selected ? "rgba(160, 162, 172, 0.85)" : "rgba(125, 128, 138, 0.45)";
+          ctx.lineWidth = selected ? 1.8 : 1.1;
+          ctx.setLineDash([3, 6]);
+        }
+        ctx.beginPath();
+        ctx.moveTo(start.x, start.y);
+        ctx.lineTo(end.x, end.y);
+        ctx.stroke();
+      }
+    }
+  }
+  ctx.restore();
+}
+
+function drawConstellationLabels() {
+  const constellations = shownConstellations();
+  if (!constellations.length || !state.objectsById.size) return;
+
+  ctx.save();
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  for (const constellation of constellations) {
+    const stats = constellationStats(constellation);
+    if (!stats.centre || stats.centre.altitude < 2) continue;
+    const selected = constellation.id === state.selectedConstellationId;
+    const position = polarToCanvas(stats.centre.altitude, stats.centre.azimuth);
+    const visibleNow = stats.detectable.length >= Math.max(2, stats.stars.length / 2);
+    ctx.font = `${selected ? 700 : 500} ${selected ? 13 : 11}px system-ui, sans-serif`;
+    ctx.fillStyle = visibleNow
+      ? `rgba(150, 200, 255, ${selected ? 1 : 0.75})`
+      : `rgba(140, 143, 152, ${selected ? 0.95 : 0.6})`;
+    ctx.fillText(constellation.name, position.x, position.y);
+  }
+  ctx.restore();
+}
+
+function selectConstellation(constellationId) {
+  state.selectedConstellationId = constellationId;
+  state.selectedId = null;
+  renderSearchResults();
+  renderSelection();
+  drawSky();
+}
+
+function renderConstellationSelection(constellation) {
+  const stats = constellationStats(constellation);
+  elements.selectionEmpty.classList.add("hidden");
+  elements.selectionDetails.classList.remove("hidden");
+  elements.slewButton.disabled = !stats.centre || stats.centre.altitude < 0;
+  elements.slewButton.textContent = "Point camera at constellation";
+  const english = constellation.english && constellation.english !== constellation.name
+    ? ` (${constellation.english})`
+    : "";
+  const centre = stats.centre;
+  elements.selectionDetails.innerHTML = `
+    <strong>${constellation.name}${english}</strong>
+    <span class="muted">constellation ${constellation.abbreviation} | ${constellationVisibilityLabel(stats)}</span>
+    <div class="metric-grid">
+      ${metric("Centre alt", centre ? `${formatNumber(centre.altitude, 1)} deg` : "-")}
+      ${metric("Centre az", centre ? `${formatNumber(centre.azimuth, 1)} deg` : "-")}
+      ${metric("Stars in figure", String(stats.stars.length))}
+      ${metric("Visible now", String(stats.detectable.length))}
+    </div>
+    ${stats.brightest ? `<span class="muted">Brightest star: ${stats.brightest.name} (mag ${formatNumber(stats.brightest.magnitude, 2)})</span>` : ""}
+    <span class="muted">Lines: Stellarium "modern" sky culture (IAU constellations), CC BY-SA 4.0</span>
+    ${constellationsEnabled() ? "" : `<span class="muted">Only this constellation is drawn. Turn on "Constellations" to see all of them.</span>`}
+  `;
+}
+
+function pointAtSelectedConstellation() {
+  const constellation = selectedConstellation();
+  if (!constellation) return;
+  const stats = constellationStats(constellation);
+  if (!stats.centre) return;
+  setCameraPointing(stats.centre.azimuth, Math.max(0, stats.centre.altitude));
+  elements.statusText.textContent = `Camera view pointed at ${constellation.name}`;
 }
 
 function drawGrid() {
@@ -659,8 +852,9 @@ function findObjectAt(clientX, clientY) {
   let closest = null;
   let closestDistance = Infinity;
 
+  const constellationStars = shownConstellationStarIds();
   for (const item of state.objects) {
-    if (detectableOnly && !item.detectable) continue;
+    if (detectableOnly && !item.detectable && !(item.visible && constellationStars.has(item.id))) continue;
     const position = project(item);
     const distance = Math.hypot(position.x - x, position.y - y);
     const hitRadius = Math.max(12, starRadius(item) + 5);
@@ -675,6 +869,7 @@ function findObjectAt(clientX, clientY) {
 
 function selectObject(objectId) {
   state.selectedId = objectId;
+  state.selectedConstellationId = null;
   renderSearchResults();
   renderSelection();
   drawSky();
@@ -685,6 +880,12 @@ function selectedObject() {
 }
 
 function renderSelection() {
+  const constellation = selectedConstellation();
+  if (constellation) {
+    renderConstellationSelection(constellation);
+    return;
+  }
+  elements.slewButton.textContent = "Slew simulated mount";
   const item = selectedObject();
   if (!item) {
     elements.selectionEmpty.classList.remove("hidden");
@@ -729,6 +930,24 @@ function visibilityLabel(item) {
 
 function renderSearchResults() {
   const needle = elements.searchInput.value.trim().toLowerCase();
+  const constellationResults = needle
+    ? state.constellations
+        .filter((item) => `${item.name} ${item.english} ${item.abbreviation} constellation`.toLowerCase().includes(needle))
+        .sort((a, b) => Number(!a.name.toLowerCase().startsWith(needle)) - Number(!b.name.toLowerCase().startsWith(needle)))
+        .slice(0, 5)
+    : [];
+  const constellationHtml = constellationResults
+    .map((item) => {
+      const active = item.id === state.selectedConstellationId ? " active" : "";
+      const english = item.english && item.english !== item.name ? ` (${item.english})` : "";
+      return `
+        <button class="result-button${active}" type="button" data-constellation-id="${item.id}">
+          <span>${item.name}${english}<br><small class="constellation-tag">constellation</small></span>
+          <small>${constellationVisibilityLabel(constellationStats(item))}</small>
+        </button>
+      `;
+    })
+    .join("");
   const results = state.objects
     .filter((item) => {
       if (!needle) return true;
@@ -736,7 +955,7 @@ function renderSearchResults() {
     })
     .slice(0, 10);
 
-  elements.searchResults.innerHTML = results
+  elements.searchResults.innerHTML = constellationHtml + results
     .map((item) => {
       const active = item.id === state.selectedId ? " active" : "";
       return `
@@ -750,6 +969,10 @@ function renderSearchResults() {
 }
 
 async function slewSelected() {
+  if (selectedConstellation()) {
+    pointAtSelectedConstellation();
+    return;
+  }
   const item = selectedObject();
   if (!item) return;
 
@@ -896,6 +1119,13 @@ function scheduleReverseSearch() {
 setCurrentLocalTime();
 updateReadouts();
 initLocation();
+try {
+  elements.constellationsInput.checked = localStorage.getItem(CONSTELLATION_STORAGE_KEY) === "1";
+} catch (error) {
+  elements.constellationsInput.checked = false;
+}
+elements.constellationLegend.classList.toggle("hidden", !constellationsEnabled());
+loadConstellations();
 loadSky();
 requestGpsLocation({ automatic: true });
 resizeCanvas();
@@ -944,6 +1174,11 @@ for (const input of [
 }
 elements.searchInput.addEventListener("input", renderSearchResults);
 elements.searchResults.addEventListener("click", (event) => {
+  const constellationButton = event.target.closest("[data-constellation-id]");
+  if (constellationButton) {
+    selectConstellation(constellationButton.dataset.constellationId);
+    return;
+  }
   const button = event.target.closest("[data-id]");
   if (button) selectObject(button.dataset.id);
 });
@@ -967,6 +1202,16 @@ elements.resetCalibrationButton.addEventListener("click", () => {
 elements.slewButton.addEventListener("click", slewSelected);
 elements.reverseButton.addEventListener("click", reverseSearch);
 elements.visibleOnlyInput.addEventListener("change", drawSky);
+elements.constellationsInput.addEventListener("change", () => {
+  try {
+    localStorage.setItem(CONSTELLATION_STORAGE_KEY, constellationsEnabled() ? "1" : "0");
+  } catch (error) {
+    // Storage unavailable; the toggle still works for this session.
+  }
+  elements.constellationLegend.classList.toggle("hidden", !constellationsEnabled());
+  renderSelection();
+  drawSky();
+});
 elements.zoomInput.addEventListener("input", () => {
   state.zoom = Number(elements.zoomInput.value);
   drawSky();

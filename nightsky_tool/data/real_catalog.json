@@ -7,7 +7,7 @@
         "name": "HYG Database v4.2",
         "url": "https://astronexus.com/projects/hyg",
         "license": "CC BY-SA 4.0",
-        "used_for": "Stars with apparent magnitude <= 6.5."
+        "used_for": "Stars with apparent magnitude <= 6.5, plus the few fainter stars used in constellation lines."
       },
       {
         "name": "OpenNGC",
@@ -132241,6 +132241,34 @@
       "catalog_id": "HYG 119388",
       "pm_ra_mas_yr": -35.48,
       "pm_dec_mas_yr": -35.23
+    },
+    {
+      "id": "hyg-30592",
+      "name": "HIP 30665",
+      "type": "star",
+      "ra_deg": 96.66336,
+      "dec_deg": 13.101172,
+      "magnitude": 6.6,
+      "description": "Star from HYG v4.2. Constellation Gem Spectral type F7V HIP 30665",
+      "source": "HYG Database v4.2",
+      "source_url": "https://astronexus.com/projects/hyg",
+      "catalog_id": "HIP 30665",
+      "pm_ra_mas_yr": 10.74,
+      "pm_dec_mas_yr": -102.47
+    },
+    {
+      "id": "hyg-33078",
+      "name": "HIP 33165",
+      "type": "star",
+      "ra_deg": 103.554345,
+      "dec_deg": -23.928336,
+      "magnitude": 6.65,
+      "description": "Star from HYG v4.2. Constellation CMa Spectral type WN5 (SB1) HIP 33165",
+      "source": "HYG Database v4.2",
+      "source_url": "https://astronexus.com/projects/hyg",
+      "catalog_id": "HIP 33165",
+      "pm_ra_mas_yr": -3.86,
+      "pm_dec_mas_yr": 4.75
     },
     {
       "id": "openngc-m040",

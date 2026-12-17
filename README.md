@@ -70,7 +70,14 @@ http://127.0.0.1:9000
 - Reverse search the current camera field of view.
 - Filter the map with a light-pollution visibility score.
 - Calibrate visibility with bright/faint reference targets.
-- Search/select stars, galaxies, nebulae, the Moon, and planets.
+- Search/select stars, galaxies, nebulae, constellations, the Moon, and planets.
+- Constellations toggle (top bar): draws the 88 IAU constellation figures with names.
+  Light-blue dotted lines connect stars you can see right now; grey dashed lines mean
+  at least one of the two stars is too faint for the current visibility score, below
+  the horizon, or washed out by twilight. Stars of a figure are drawn (dimmed) even
+  with "Detectable only" on. Searching a constellation (Latin or English name, e.g.
+  "Orion" or "Southern Cross") selects it, draws it even when the toggle is off, and
+  "Point camera at constellation" turns the simulated camera view to its centre.
 - Send a selected target to a simulated mount controller.
 
 The simulated mount controller does not talk to hardware. It returns the azimuth
@@ -92,6 +99,9 @@ against the source catalogs and NASA JPL Horizons.
   Star positions include proper motion.
 - Deep-sky objects are generated from OpenNGC (`NGC.csv` + `addendum.csv`), including
   all Messier objects except M102 (a duplicate of M101) and brighter named NGC/IC objects.
+- Constellation lines come from Stellarium's "modern" sky culture (IAU
+  constellations, CC BY-SA 4.0), stored in
+  `nightsky_tool/data/sources/stellarium_modern_index.json`.
 - Sun and planet positions are computed at runtime from NASA/JPL Keplerian elements
   (1800-2050) with light-time correction; planet brightness uses Mallama & Hilton (2018).
 - The Moon uses the full Meeus ch. 47 series with topocentric parallax, phase and
@@ -133,6 +143,7 @@ nightsky_tool/
   server.py            Small local HTTP API and static file server
   data/
     real_catalog.json  Generated fixed-object catalog
+    constellations.json Generated constellation line figures
     sources/           Downloaded HYG/OpenNGC source files
   solar_system.py      Runtime Moon and planet position provider
   static/

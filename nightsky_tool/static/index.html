@@ -103,7 +103,7 @@
           <h2>Target</h2>
           <label>
             Search
-            <input id="searchInput" type="search" placeholder="Sirius, M31, Moon, Jupiter">
+            <input id="searchInput" type="search" placeholder="Sirius, M31, Moon, Jupiter, Orion">
           </label>
           <div id="searchResults" class="search-results" aria-live="polite"></div>
         </section>
@@ -122,11 +122,19 @@
             <span id="visibleCount">0 visible</span>
             <span id="hoverText">Zenith centered projection</span>
             <span id="cameraText">Camera 0 deg az, 45 deg alt</span>
+            <span id="constellationLegend" class="constellation-legend hidden">
+              <span class="legend-line visible-line"></span> visible now
+              <span class="legend-line faint-line"></span> not visible now
+            </span>
           </div>
           <div class="map-tools">
             <label class="inline-toggle">
               <input id="visibleOnlyInput" type="checkbox" checked>
               Detectable only
+            </label>
+            <label class="inline-toggle">
+              <input id="constellationsInput" type="checkbox">
+              Constellations
             </label>
             <label class="zoom-control">
               Zoom

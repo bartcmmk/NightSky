@@ -9,6 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "nightsky_tool" / "data" / "sources"
 OUTPUT = ROOT / "nightsky_tool" / "data" / "real_catalog.json"
+CONSTELLATION_SOURCE = SOURCES / "stellarium_modern_index.json"
+CONSTELLATION_OUTPUT = ROOT / "nightsky_tool" / "data" / "constellations.json"
+STELLARIUM_URL = "https://github.com/Stellarium/stellarium/tree/master/skycultures/modern"
 
 HYG_URL = "https://astronexus.com/projects/hyg"
 OPENNGC_URL = "https://github.com/mattiaverga/OpenNGC"
@@ -39,8 +42,12 @@ MESSIER_EXTRA_TYPE_MAP = {
 
 
 def main() -> None:
+    constellations = load_constellation_source()
+    line_hips = {hip for item in constellations for line in item["lines"] for hip in line}
+
     objects = []
-    objects.extend(load_hyg_stars())
+    hyg_stars, hip_to_id = load_hyg_stars(extra_hips=line_hips)
+    objects.extend(hyg_stars)
     objects.extend(load_openngc_objects())
     objects = sorted(objects, key=lambda item: (item["type"], item["magnitude"], item["name"]))
 
@@ -53,7 +60,10 @@ def main() -> None:
                     "name": "HYG Database v4.2",
                     "url": HYG_URL,
                     "license": "CC BY-SA 4.0",
-                    "used_for": "Stars with apparent magnitude <= 6.5.",
+                    "used_for": (
+                        "Stars with apparent magnitude <= 6.5, plus the few fainter "
+                        "stars used in constellation lines."
+                    ),
                 },
                 {
                     "name": "OpenNGC",
@@ -70,11 +80,81 @@ def main() -> None:
     }
     OUTPUT.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(f"Wrote {len(objects)} fixed objects to {OUTPUT}")
+    write_constellations(constellations, hip_to_id)
 
 
-def load_hyg_stars() -> list[dict]:
+def load_constellation_source() -> list[dict]:
+    """Stellarium 'modern' sky culture: the 88 IAU constellations as HIP-number polylines."""
+    if not CONSTELLATION_SOURCE.exists():
+        print(f"Warning: {CONSTELLATION_SOURCE} is missing; no constellation lines.")
+        return []
+    payload = json.loads(CONSTELLATION_SOURCE.read_text(encoding="utf-8"))
+    result = []
+    for item in payload.get("constellations", []):
+        abbreviation = item["id"].split()[-1]
+        names = item.get("common_name", {})
+        result.append(
+            {
+                "abbreviation": abbreviation,
+                "name": names.get("native") or names.get("english") or abbreviation,
+                "english": names.get("english", ""),
+                "lines": [[int(hip) for hip in line] for line in item.get("lines", [])],
+            }
+        )
+    return result
+
+
+def write_constellations(constellations: list[dict], hip_to_id: dict[int, str]) -> None:
+    output = []
+    missing = 0
+    for item in constellations:
+        lines = []
+        for line in item["lines"]:
+            ids = [hip_to_id.get(hip) for hip in line]
+            missing += sum(1 for value in ids if value is None)
+            # Split a polyline where a star is missing so no wrong segment is drawn.
+            current: list[str] = []
+            for value in ids:
+                if value is None:
+                    if len(current) > 1:
+                        lines.append(current)
+                    current = []
+                else:
+                    current.append(value)
+            if len(current) > 1:
+                lines.append(current)
+        star_ids = sorted({star for line in lines for star in line})
+        output.append(
+            {
+                "id": f"constellation-{item['abbreviation'].lower()}",
+                "abbreviation": item["abbreviation"],
+                "name": item["name"],
+                "english": item["english"],
+                "lines": lines,
+                "stars": star_ids,
+            }
+        )
+    payload = {
+        "metadata": {
+            "generated_by": "tools/build_real_catalog.py",
+            "source": "Stellarium 'modern' sky culture (IAU constellations)",
+            "url": STELLARIUM_URL,
+            "license": "CC BY-SA 4.0",
+        },
+        "constellations": sorted(output, key=lambda c: c["name"]),
+    }
+    CONSTELLATION_OUTPUT.write_text(json.dumps(payload, indent=1), encoding="utf-8")
+    print(
+        f"Wrote {len(output)} constellations to {CONSTELLATION_OUTPUT}"
+        + (f" ({missing} line stars not found)" if missing else "")
+    )
+
+
+def load_hyg_stars(extra_hips: set[int] | None = None) -> tuple[list[dict], dict[int, str]]:
     path = SOURCES / "hygdata_v42.csv.gz"
+    extra_hips = extra_hips or set()
     objects = []
+    hip_to_id: dict[int, str] = {}
     with gzip.open(path, "rt", encoding="utf-8", newline="") as file:
         for row in csv.DictReader(file):
             if row.get("proper") == "Sol":
@@ -84,8 +164,11 @@ def load_hyg_stars() -> list[dict]:
             dec_deg = parse_float(row.get("dec"))
             if magnitude is None or ra_hours is None or dec_deg is None:
                 continue
-            if magnitude > 6.5:
+            hip = int(row["hip"]) if (row.get("hip") or "").strip().isdigit() else None
+            if magnitude > 6.5 and hip not in extra_hips:
                 continue
+            if hip is not None:
+                hip_to_id[hip] = f"hyg-{row['id']}"
 
             pm_ra = parse_float(row.get("pmra")) or 0.0
             pm_dec = parse_float(row.get("pmdec")) or 0.0
@@ -119,7 +202,7 @@ def load_hyg_stars() -> list[dict]:
                     "pm_dec_mas_yr": round(pm_dec, 2),
                 }
             )
-    return objects
+    return objects, hip_to_id
 
 
 def load_openngc_objects() -> list[dict]:

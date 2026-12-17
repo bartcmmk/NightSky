@@ -22,6 +22,7 @@ Sun, Moon and planets are computed from real orbital models.
 | Planets and Sun | NASA/JPL approximate Keplerian elements (valid 1800-2050) |
 | Moon | Meeus ch. 47 (ELP-2000/82, 120 periodic terms) |
 | Planet brightness | Mallama & Hilton (2018), the formulas JPL Horizons uses |
+| Constellation figures (88) | Stellarium "modern" sky culture, lines between Hipparcos stars; all 711 line stars matched in HYG |
 
 ## Accuracy now, compared with NASA JPL Horizons
 

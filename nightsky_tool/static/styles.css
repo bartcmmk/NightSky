@@ -411,3 +411,35 @@ input:focus {
     grid-template-columns: 1fr;
   }
 }
+
+.constellation-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.constellation-legend.hidden {
+  display: none;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 26px;
+  border-top: 2px dotted;
+  margin-left: 6px;
+}
+
+.legend-line.visible-line {
+  border-color: rgba(150, 200, 255, 0.85);
+}
+
+.legend-line.faint-line {
+  border-color: rgba(125, 128, 138, 0.7);
+  border-top-style: dashed;
+}
+
+.result-button small.constellation-tag {
+  color: #96c8ff;
+}
